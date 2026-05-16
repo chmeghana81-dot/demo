@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>complete responsive flower website desgin tutorial</title>
+    <!--font awesome cdn link -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+   <!--custom css file link -->
+   <style>
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+   }
+   html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+
+   }
+   section{
+    padding: 2rem 9%;
+
+   }
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: rgb(44,42,42);
+    color:aliceblue ;
+    padding:0.9rem 3.5rem ;
+    cursor:pointer ;
+    font-size:1.7rem ;
+}
+
+
+   .btn:hover
+   header{
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: white;
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0.5rem 1rem black;
+   }
+   header.logo{
+    font-size: 3rem;
+    color: black;
+    font-weight: bolder;
+   }
+   header.logo span{
+    color: var(--pink);
+
+   }
+   header.navbar a{
+    font-size: 2rem;
+    padding: 0 1.5rem;
+    color: gray;
+   }
+   header.navbar a:hover{
+    color: var(--pink);
+   }
+   header.icons a{
+    font-size: 2.5rem;
+    color: black;
+    margin-left: 1.5rem;
+   }
+   header.icons a:hover{
+    color: var(--pink);
+
+   }
+   header #toggler{
+    display: none;
+   }
+   header .fa-bars{
+    font-size: 3rem;
+    color:black ;
+    border-radius: 5rem;
+    padding: .5rem 1.5rem;
+    cursor: pointer;
+    border: .1rem solid black;
+    display: none;
+   }
+   .home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url(pink.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+
+   }
+   .home .content{
+    max-width: 50rem;
+   }
+.home .content h3{
+    font-size: 6rem;
+    color: #333;
+}
+.home .content span{
+    font-size: 3.5rem;
+    color: var(--pink);
+    padding:1rem 0 ;
+    line-height: 1.5;
+}
+.home .content span{
+    font-size: 3.5rem;
+    color: #999;
+    padding:1rem 0 ;
+    line-height: 1.5;
+}
+
+    @media  (max: width 991px;){
+        html{
+            font-size: 55%;
+        }
+        header{
+            padding: 2rem;
+
+        }
+    }
+    @media(max-width : 768px){
+        header .fa-bars{
+            display: block;
+        }
+        header .navbar{
+            position: absolute;
+            top: 100%;left: 0; right: 0;
+            background: white;
+            border-top: .1rem solid black;
+            clip-path:polygon(0 0,100% 0,0 0) ;
+
+        }
+        header #toggler:checked ~ .navbar{
+            clip-path:polygon(0 0,100% 0,100% 100%,0% 100%) ;
+        }
+        header
+
+
+        header .navbar a{
+            margin: 1.5rem; 
+            padding: 1.5rem;
+            background: white;
+            border: .1rem solid black;
+            display: block;
+        }
+    }
+    @media(max-width:450px){
+        html{
+            font-size: 50%;
+        }
+    }
+      
+        
+    
+   
+   
+   </style>
+  
+</head>
+<body>
+    <head>
+        <!--header section ends-->
+        <!--header section starts-->
+        
+        <header>
+
+          <input type="checkbox" name="" id="toggler">
+            <label for="toggler" class="fas fa-bars"></label>
+            <input type="text">
+        <a href="#" class="logo">flower <span>.</span></a>
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#about">About</a>
+            <a href="#products">products</a>
+            <a href="#review">review</a>
+            <a href="#contact">contact</a>
+        </nav>
+        <div class="icons">
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-user"></a>
+        </div>
+        </header>
+
+    </head>
+    <!--header section ends-->
+    <!-- home section starts -->
+     <section class="home" id="home">
+        <div class="content">
+            <h3>fresh flowers</h3>
+            <span>natural & beautiful flowers</span>
+            <p> lorem ipsum dolor sit amet consectetur adipisicing elit . Beatae laborum ut minus corrupti dolorum dolore assumenda iste voluptate dolorem pariatur .</p>
+
+
+      <a href="#" class="btn">shop now</a>
+
+        </div>
+
+     </section>
+
+</body>
+</html>
